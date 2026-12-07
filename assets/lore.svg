@@ -4,16 +4,16 @@
       @keyframes dR { 0%, 100% { transform: translateY(5px); } 50% { transform: translateY(-6px); } }
       @keyframes dM { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.07); } }
       @keyframes hF { 0%, 100% { transform: translate(-7px, 5px) rotate(-6deg); } 50% { transform: translate(10px, -7px) rotate(-2deg); } }
-      @keyframes sR { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(9deg); } }
-      @keyframes sW { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-9deg); } }
+      @keyframes sR { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(8deg); } }
+      @keyframes sW { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-8deg); } }
       @keyframes sC { 0%, 100% { transform: scale(0.75); } 50% { transform: scale(1.25); } }
       @keyframes lF { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
       @keyframes aO { from { transform: rotate(0deg) translateX(40px) rotate(0deg); } to { transform: rotate(360deg) translateX(40px) rotate(-360deg); } }
       .dr { animation: dR 2.1s ease-in-out infinite; }
       .dm { transform-box: fill-box; transform-origin: center; animation: dM 1.3s ease-in-out infinite; }
       .hpf { animation: hF 2.4s ease-in-out infinite; }
-      .swr { transform-origin: bottom left; animation: sR 1.15s ease-in-out infinite; }
-      .sww { transform-origin: bottom right; animation: sW 1.15s ease-in-out infinite; }
+      .swr { animation: sR 1.15s ease-in-out infinite; }
+      .sww { animation: sW 1.15s ease-in-out infinite; }
       .swc { transform-box: fill-box; transform-origin: center; animation: sC 0.58s ease-in-out infinite; }
       .lrf { animation: lF 2.6s ease-in-out infinite; }
       .amn { animation: aO 4.8s linear infinite; }
@@ -24,7 +24,7 @@
   <rect x="6" y="4" width="822" height="34" fill="#DDD6FE" stroke="#000" stroke-width="3.5" />
   <rect x="6" y="4" width="76" height="34" fill="#18181B" />
   <text x="44" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="13" fill="#DDD6FE">04</text>
-  <text x="98" y="26" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-weight="900" font-size="15" fill="#000" letter-spacing="1">LORE & COSMOS</text>
+  <text x="98" y="26" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-weight="900" font-size="15" fill="#000" letter-spacing="1">LORE &amp; COSMOS</text>
   <text x="812" y="26" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="13" fill="#000">///</text>
 
   <g transform="translate(6, 50)">
