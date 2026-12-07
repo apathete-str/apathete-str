@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 374" width="100%">
+  <defs>
+    <style>
+      @keyframes tFlapL { 0%, 100% { transform: rotate(10deg); } 50% { transform: rotate(-42deg); } }
+      @keyframes tFlapR { 0%, 100% { transform: rotate(-10deg); } 50% { transform: rotate(42deg); } }
+      @keyframes tHop { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+      @keyframes rSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes tRot { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes fWing { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(5px, -5px); } }
+      @keyframes nHex { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+      @keyframes sFlm { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+      @keyframes fZm { 0%, 100% { transform: translateX(-5px); } 50% { transform: translateX(6px); } }
+      @keyframes twA { 0%, 100% { transform: translateX(-5px); } 50% { transform: translateX(5px); } }
+      @keyframes twB { 0%, 100% { transform: translateX(5px); } 50% { transform: translateX(-5px); } }
+      .tfl { transform-origin: top right; animation: tFlapL 0.65s ease-in-out infinite; }
+      .tfr { transform-origin: top left; animation: tFlapR 0.65s ease-in-out infinite; }
+      .thop { animation: tHop 0.65s ease-in-out infinite; }
+      .ratom { transform-box: fill-box; transform-origin: center; animation: rSpin 5.5s linear infinite; }
+      .trot { transform-box: fill-box; transform-origin: center; animation: tRot 4.4s linear infinite; }
+      .fwing { animation: fWing 1.2s ease-in-out infinite; }
+      .nhex { transform-box: fill-box; transform-origin: center; animation: nHex 1.4s ease-in-out infinite; }
+      .sflm { animation: sFlm 1.2s ease-in-out infinite; }
+      .fzm { animation: fZm 0.95s ease-in-out infinite; }
+      .twa { animation: twA 1.6s ease-in-out infinite; }
+      .twb { animation: twB 1.6s ease-in-out infinite; }
+    </style>
+    <pattern id="d-light" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#000" opacity="0.11" /></pattern>
+    <pattern id="d-dark" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#FFF" opacity="0.10" /></pattern>
+  </defs>
+  
+  <rect x="11" y="9" width="822" height="38" fill="#000" />
+  <rect x="6" y="4" width="822" height="38" fill="#A5F3FC" stroke="#000" stroke-width="3.5" />
+  <rect x="6" y="4" width="76" height="38" fill="#18181B" />
+  <text x="44" y="29" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="13" fill="#A5F3FC">02</text>
+  <text x="98" y="29" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-weight="900" font-size="17" fill="#000" letter-spacing="1">FRAMEWORKS & PLATFORMS</text>
+  <text x="812" y="29" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="13" fill="#000">///</text>
+  
+  <g transform="translate(6, 56)">
+    <rect x="6" y="6" width="192" height="144" fill="#000" />
+    <rect x="0" y="0" width="192" height="144" fill="#F4F0EA" stroke="#000" stroke-width="3.5" />
+    <rect x="2" y="2" width="188" height="104" fill="url(#d-light)" />
+    <line x1="0" y1="108" x2="192" y2="108" stroke="#000" stroke-width="3.5" />
+    <rect x="2" y="110" width="188" height="32" fill="#FEF08A" />
+    <text x="96" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="14" fill="#000">LINUX</text>
+    <g transform="translate(96, 54) scale(1.12)"><g class="thop">
+      <g transform="translate(-19, 0)"><ellipse cx="-11" cy="4" rx="13" ry="6.5" fill="#18181B" stroke="#000" stroke-width="2.8" class="tfl" /></g>
+      <g transform="translate(19, 0)"><ellipse cx="11" cy="4" rx="13" ry="6.5" fill="#18181B" stroke="#000" stroke-width="2.8" class="tfr" /></g>
+      <ellipse cx="-9" cy="26" rx="9" ry="4.5" fill="#FDBA74" stroke="#000" stroke-width="2.4" /><ellipse cx="9" cy="26" rx="9" ry="4.5" fill="#FDBA74" stroke="#000" stroke-width="2.4" />
+      <ellipse cx="0" cy="5" rx="21" ry="22" fill="#18181B" stroke="#000" stroke-width="2.8" /><ellipse cx="0" cy="9" rx="13" ry="15" fill="#FFF" />
+      <circle cx="0" cy="-15" r="14" fill="#18181B" stroke="#000" stroke-width="2.8" />
+      <circle cx="-4.5" cy="-17" r="3.6" fill="#FFF" /><circle cx="-3.5" cy="-17" r="1.8" fill="#000" />
+      <circle cx="4.5" cy="-17" r="3.6" fill="#FFF" /><circle cx="5.5" cy="-17" r="1.8" fill="#000" />
+      <polygon points="-5.5,-10 5.5,-10 0,-4" fill="#FDBA74" stroke="#000" stroke-width="2" />
+    </g></g>
+  </g>
+  <g transform="translate(216, 56)">
+    <rect x="6" y="6" width="192" height="144" fill="#000" />
+    <rect x="0" y="0" width="192" height="144" fill="#18181B" stroke="#000" stroke-width="3.5" />
+    <rect x="2" y="2" width="188" height="104" fill="url(#d-dark)" />
+    <line x1="0" y1="108" x2="192" y2="108" stroke="#000" stroke-width="3.5" />
+    <rect x="2" y="110" width="188" height="32" fill="#A5F3FC" />
+    <text x="96" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="14" fill="#000">REACT</text>
+    <g transform="translate(96, 54) scale(1.12)"><g class="ratom">
+      <ellipse cx="0" cy="0" rx="32" ry="12" fill="none" stroke="#67E8F9" stroke-width="3.2" />
+      <ellipse cx="0" cy="0" rx="32" ry="12" fill="none" stroke="#FEF08A" stroke-width="3.2" transform="rotate(60)" />
+      <ellipse cx="0" cy="0" rx="32" ry="12" fill="none" stroke="#FDA4AF" stroke-width="3.2" transform="rotate(120)" />
+    </g><circle cx="0" cy="0" r="6.5" fill="#86EFAC" stroke="#000" stroke-width="2.2" /></g>
+  </g>
+  <g transform="translate(426, 56)">
+    <rect x="6" y="6" width="192" height="144" fill="#000" />
+    <rect x="0" y="0" width="192" height="144" fill="#F4F0EA" stroke="#000" stroke-width="3.5" />
+    <rect x="2" y="2" width="188" height="104" fill="url(#d-light)" />
+    <line x1="0" y1="108" x2="192" y2="108" stroke="#000" stroke-width="3.5" />
+    <rect x="2" y="110" width="188" height="32" fill="#BBF7D0" />
+    <text x="96" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="14" fill="#000">TAURI v2</text>
+    <g transform="translate(96, 54) scale(1.12)"><g class="trot">
+      <path d="M-24,-5 A24,24 0 0,1 20,-15" fill="none" stroke="#FEF08A" stroke-width="8" stroke-linecap="round" />
+      <path d="M-24,-5 A24,24 0 0,1 20,-15" fill="none" stroke="#000" stroke-width="2.8" stroke-linecap="round" />
+      <path d="M24,5 A24,24 0 0,1 -20,15" fill="none" stroke="#67E8F9" stroke-width="8" stroke-linecap="round" />
+      <path d="M24,5 A24,24 0 0,1 -20,15" fill="none" stroke="#000" stroke-width="2.8" stroke-linecap="round" />
+      <circle cx="-11" cy="-5" r="7.5" fill="#FEF08A" stroke="#000" stroke-width="2.8" /><circle cx="11" cy="5" r="7.5" fill="#67E8F9" stroke="#000" stroke-width="2.8" />
+    </g></g>
+  </g>
+  <g transform="translate(636, 56)">
+    <rect x="6" y="6" width="192" height="144" fill="#000" />
+    <rect x="0" y="0" width="192" height="144" fill="#F4F0EA" stroke="#000" stroke-width="3.5" />
+    <rect x="2" y="2" width="188" height="104" fill="url(#d-light)" />
+    <line x1="0" y1="108" x2="192" y2="108" stroke="#000" stroke-width="3.5" />
+    <rect x="2" y="110" width="188" height="32" fill="#DDD6FE" />
+    <text x="96" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="14" fill="#000">FLUTTER</text>
+    <g transform="translate(96, 54) scale(1.12)"><g class="fwing">
+      <polygon points="-22,0 6,-26 22,-26 -6,0" fill="#67E8F9" stroke="#000" stroke-width="2.8" />
+      <polygon points="-6,0 15,-13 26,-2 6,13" fill="#DDD6FE" stroke="#000" stroke-width="2.8" />
+      <polygon points="-6,0 6,13 22,26 6,26 -13,7" fill="#FFFFFF" stroke="#000" stroke-width="2.8" />
+    </g></g>
+  </g>
+  <g transform="translate(6, 218)">
+    <rect x="6" y="6" width="192" height="144" fill="#000" />
+    <rect x="0" y="0" width="192" height="144" fill="#F4F0EA" stroke="#000" stroke-width="3.5" />
+    <rect x="2" y="2" width="188" height="104" fill="url(#d-light)" />
+    <line x1="0" y1="108" x2="192" y2="108" stroke="#000" stroke-width="3.5" />
+    <rect x="2" y="110" width="188" height="32" fill="#BBF7D0" />
+    <text x="96" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="14" fill="#000">NODE.JS</text>
+    <g transform="translate(96, 54) scale(1.12)"><g class="nhex">
+      <polygon points="0,-28 25,-14 25,14 0,28 -25,14 -25,-14" fill="#86EFAC" stroke="#000" stroke-width="3.2" />
+      <text x="0" y="6" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="15" fill="#000">NODE</text>
+    </g></g>
+  </g>
+  <g transform="translate(216, 218)">
+    <rect x="6" y="6" width="192" height="144" fill="#000" />
+    <rect x="0" y="0" width="192" height="144" fill="#F4F0EA" stroke="#000" stroke-width="3.5" />
+    <rect x="2" y="2" width="188" height="104" fill="url(#d-light)" />
+    <line x1="0" y1="108" x2="192" y2="108" stroke="#000" stroke-width="3.5" />
+    <rect x="2" y="110" width="188" height="32" fill="#FED7AA" />
+    <text x="96" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="14" fill="#000">SVELTE 5</text>
+    <g transform="translate(96, 54) scale(1.12)"><g class="sflm">
+      <path d="M11,-26 C24,-17 22,-2 7,6 L15,13 C24,22 6,31 -11,22 C-24,13 -22,-2 -7,-9 L-15,-17 C-20,-26 0,-31 11,-26 Z" fill="#FDA4AF" stroke="#000" stroke-width="3.2" />
+      <text x="0" y="6" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="20" fill="#000">S5</text>
+    </g></g>
+  </g>
+  <g transform="translate(426, 218)">
+    <rect x="6" y="6" width="192" height="144" fill="#000" />
+    <rect x="0" y="0" width="192" height="144" fill="#F4F0EA" stroke="#000" stroke-width="3.5" />
+    <rect x="2" y="2" width="188" height="104" fill="url(#d-light)" />
+    <line x1="0" y1="108" x2="192" y2="108" stroke="#000" stroke-width="3.5" />
+    <rect x="2" y="110" width="188" height="32" fill="#FECDD3" />
+    <text x="96" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="14" fill="#000">FASTAPI</text>
+    <g transform="translate(96, 54) scale(1.12)"><circle cx="0" cy="0" r="26" fill="#BBF7D0" stroke="#000" stroke-width="3.2" />
+      <g class="fzm"><polygon points="4,-17 -11,2 0,2 -5,17 13,-2 2,-2" fill="#FEF08A" stroke="#000" stroke-width="2.4" /></g></g>
+  </g>
+  <g transform="translate(636, 218)">
+    <rect x="6" y="6" width="192" height="144" fill="#000" />
+    <rect x="0" y="0" width="192" height="144" fill="#F4F0EA" stroke="#000" stroke-width="3.5" />
+    <rect x="2" y="2" width="188" height="104" fill="url(#d-light)" />
+    <line x1="0" y1="108" x2="192" y2="108" stroke="#000" stroke-width="3.5" />
+    <rect x="2" y="110" width="188" height="32" fill="#A5F3FC" />
+    <text x="96" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="14" fill="#000">TAILWIND</text>
+    <g transform="translate(96, 54) scale(1.12)"><path d="M-30,-4 Q-15,-22 0,-7 T30,-11 Q15,7 0,-2 T-30,-4 Z" fill="#67E8F9" stroke="#000" stroke-width="2.8" class="twa" />
+      <path d="M-30,13 Q-15,-5 0,9 T30,5 Q15,23 0,14 T-30,13 Z" fill="#FFFFFF" stroke="#000" stroke-width="2.8" class="twb" /></g>
+  </g>
+</svg>

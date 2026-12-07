@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 228" width="100%">
+  <defs>
+    <style>
+      @keyframes rW { 0%, 100% { transform: translateX(-10px); } 50% { transform: translateX(10px); } }
+      @keyframes rF { 0%, 100% { transform: skewY(0deg); } 50% { transform: skewY(-10deg); } }
+      .rwv { animation: rW 2.8s ease-in-out infinite; }
+      .rfg { transform-origin: top left; animation: rF 1.5s ease-in-out infinite; }
+    </style>
+    <clipPath id="rvc"><rect x="2" y="130" width="398" height="34" /></clipPath>
+  </defs>
+  
+  <rect x="11" y="9" width="822" height="34" fill="#000" />
+  <rect x="6" y="4" width="822" height="34" fill="#FED7AA" stroke="#000" stroke-width="3.5" />
+  <rect x="6" y="4" width="76" height="34" fill="#18181B" />
+  <text x="44" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="13" fill="#FED7AA">05</text>
+  <text x="98" y="26" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-weight="900" font-size="15" fill="#000" letter-spacing="1">ROOTS & CAMPUS</text>
+  <text x="812" y="26" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="13" fill="#000">///</text>
+
+  <g transform="translate(6, 50)">
+    <rect x="6" y="6" width="402" height="166" fill="#000" /><rect x="0" y="0" width="402" height="166" fill="#FED7AA" stroke="#000" stroke-width="3.5" />
+    <rect x="0" y="0" width="402" height="28" fill="#FEF08A" stroke="#000" stroke-width="3.5" /><text x="12" y="19" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="11.5" fill="#000">LOCATION // KOLKATA, INDIA</text>
+    <rect x="312" y="5" width="82" height="18" fill="#18181B" /><text x="353" y="18" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="9.5" fill="#FEF08A">CITY OF JOY</text>
+    <circle cx="201" cy="118" r="42" fill="#FEF08A" stroke="#000" stroke-width="3" />
+    <g stroke="#000" stroke-linecap="square">
+      <line x1="10" y1="126" x2="392" y2="126" stroke-width="5.5" />
+      <polygon points="104,126 112,50 126,50 134,126" fill="#18181B" stroke-width="3" />
+      <polygon points="268,126 276,50 290,50 298,126" fill="#18181B" stroke-width="3" />
+      <path d="M16,126 L112,50 L201,80 L290,50 L386,126" fill="none" stroke-width="4.5" />
+      <path d="M44,126 L68,86 L88,126 L112,50 M134,126 L158,67 L180,126 L201,80 L222,126 L244,67 L268,126 M290,50 L314,126 L334,86 L358,126" fill="none" stroke-width="2.6" />
+    </g>
+    <rect x="2" y="130" width="398" height="34" fill="#A5F3FC" stroke="#000" stroke-width="2.8" />
+    <g clip-path="url(#rvc)"><g class="rwv"><path d="M-20,142 Q10,134 40,142 T100,142 T160,142 T220,142 T280,142 T340,142 T400,142 T460,142" fill="none" stroke="#000" stroke-width="2.6" /></g></g>
+    <rect x="11" y="37" width="116" height="20" fill="#F4F0EA" stroke="#000" stroke-width="2.2" /><text x="69" y="51" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="9.5" fill="#000">HOWRAH BRIDGE</text>
+  </g>
+
+  <g transform="translate(426, 50)">
+    <rect x="6" y="6" width="402" height="166" fill="#000" /><rect x="0" y="0" width="402" height="166" fill="#F4F0EA" stroke="#000" stroke-width="3.5" />
+    <rect x="0" y="0" width="402" height="28" fill="#A5F3FC" stroke="#000" stroke-width="3.5" /><text x="12" y="19" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="11.5" fill="#000">COLLEGE // PARK STREET</text>
+    <rect x="312" y="5" width="82" height="18" fill="#18181B" /><text x="353" y="18" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="9.5" fill="#BBF7D0">EST. 1860</text>
+    <line x1="201" y1="36" x2="201" y2="58" stroke="#000" stroke-width="2.8" />
+    <g transform="translate(201, 37)"><polygon points="0,0 26,4.5 0,10.5" fill="#FDA4AF" stroke="#000" stroke-width="2" class="rfg" /></g>
+    <rect x="34" y="78" width="334" height="60" fill="#FFFFFF" stroke="#000" stroke-width="3.2" /><rect x="26" y="70" width="350" height="9" fill="#FEF08A" stroke="#000" stroke-width="2.8" />
+    <polygon points="148,70 201,46 254,70" fill="#FECDD3" stroke="#000" stroke-width="3.2" /><circle cx="201" cy="61" r="5.5" fill="#FEF08A" stroke="#000" stroke-width="2" />
+    <rect x="156" y="78" width="90" height="60" fill="#F4F0EA" stroke="#000" stroke-width="2.8" />
+    <path d="M52,136 L52,104 A10,10 0 0,1 72,104 L72,136 Z" fill="#18181B" stroke="#000" stroke-width="2.2" />
+    <path d="M88,136 L88,104 A10,10 0 0,1 108,104 L108,136 Z" fill="#18181B" stroke="#000" stroke-width="2.2" />
+    <path d="M124,136 L124,104 A10,10 0 0,1 144,104 L144,136 Z" fill="#18181B" stroke="#000" stroke-width="2.2" />
+    <path d="M178,136 L178,100 A23,19 0 0,1 224,100 L224,136 Z" fill="#A5F3FC" stroke="#000" stroke-width="2.8" />
+    <path d="M258,136 L258,104 A10,10 0 0,1 278,104 L278,136 Z" fill="#18181B" stroke="#000" stroke-width="2.2" />
+    <path d="M294,136 L294,104 A10,10 0 0,1 314,104 L314,136 Z" fill="#18181B" stroke="#000" stroke-width="2.2" />
+    <path d="M330,136 L330,104 A10,10 0 0,1 350,104 L350,136 Z" fill="#18181B" stroke="#000" stroke-width="2.2" />
+    <rect x="2" y="138" width="398" height="26" fill="#18181B" /><text x="201" y="155" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-weight="900" font-size="11.5" fill="#FEF08A">ST. XAVIER'S COLLEGE, KOLKATA • B.Sc. CS</text>
+  </g>
+</svg>
