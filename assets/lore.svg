@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 264" width="100%">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace; font-weight: 900; }
+      @keyframes wormBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+      @keyframes ringFloat { 0%, 100% { transform: translateY(0px) rotate(-4deg); } 50% { transform: translateY(-6px) rotate(4deg); } }
+      @keyframes saberHum { 0%, 100% { opacity: 1; } 50% { opacity: 0.72; } }
+      @keyframes zap { 0%, 86%, 100% { transform: scale(1); } 90% { transform: scale(1.16) rotate(-4deg); } 95% { transform: scale(1.08) rotate(3deg); } }
+      @keyframes wingL { 0%, 100% { transform: rotate(-18deg); } 50% { transform: rotate(24deg); } }
+      @keyframes wingR { 0%, 100% { transform: rotate(18deg); } 50% { transform: rotate(-24deg); } }
+      @keyframes snitchBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+      @keyframes orbit { from { transform: rotate(0deg) translateX(40px) rotate(0deg); } to { transform: rotate(360deg) translateX(40px) rotate(-360deg); } }
+      @keyframes twinkle { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(0.4); opacity: 0.35; } }
+      .w1 { animation: wormBob 1.3s ease-in-out infinite 0.0s; }
+      .w2 { animation: wormBob 1.3s ease-in-out infinite 0.18s; }
+      .w3 { animation: wormBob 1.3s ease-in-out infinite 0.36s; }
+      .w4 { animation: wormBob 1.3s ease-in-out infinite 0.54s; }
+      .w5 { animation: wormBob 1.3s ease-in-out infinite 0.72s; }
+      .ring { transform-box: fill-box; transform-origin: center; animation: ringFloat 3.0s ease-in-out infinite; }
+      .saber { animation: saberHum 0.35s ease-in-out infinite; }
+      .bolt { transform-box: fill-box; transform-origin: center; animation: zap 2.4s ease-in-out infinite; }
+      .snitch { animation: snitchBob 2.0s ease-in-out infinite; }
+      .wl { transform-box: fill-box; transform-origin: right center; animation: wingL 0.24s ease-in-out infinite; }
+      .wr { transform-box: fill-box; transform-origin: left center; animation: wingR 0.24s ease-in-out infinite; }
+      .moon { animation: orbit 5.5s linear infinite; }
+      .st1 { transform-box: fill-box; transform-origin: center; animation: twinkle 1.7s ease-in-out infinite; }
+      .st2 { transform-box: fill-box; transform-origin: center; animation: twinkle 2.3s ease-in-out infinite 0.6s; }
+      .st3 { transform-box: fill-box; transform-origin: center; animation: twinkle 2.0s ease-in-out infinite 1.1s; }
+    </style>
+  </defs>
+
+  
+  <rect x="12" y="12" width="250" height="114" fill="#000" />
+  <rect x="6" y="6" width="250" height="114" fill="#F4F0EA" stroke="#000" stroke-width="3.5" />
+  <rect x="6" y="6" width="250" height="30" fill="#FEF08A" stroke="#000" stroke-width="3.5" />
+  <text x="18" y="26" class="mono" font-size="12" fill="#000">DUNE // SHAI-HULUD</text>
+  
+  <path d="M8 118 Q65 92 130 106 T254 98 L254 118 Z" fill="#FDE047" stroke="#000" stroke-width="2.5" />
+  
+  <circle cx="46" cy="88" r="11" fill="#D97706" stroke="#000" stroke-width="2.5" class="w5" />
+  <circle cx="72" cy="84" r="13" fill="#F59E0B" stroke="#000" stroke-width="2.5" class="w4" />
+  <circle cx="100" cy="80" r="15" fill="#D97706" stroke="#000" stroke-width="2.5" class="w3" />
+  <circle cx="130" cy="78" r="17" fill="#F59E0B" stroke="#000" stroke-width="2.5" class="w2" />
+  
+  <g class="w1">
+    <circle cx="164" cy="78" r="20" fill="#92400E" stroke="#000" stroke-width="3" />
+    <circle cx="168" cy="78" r="12" fill="#000" />
+    <polygon points="168,66 165,73 171,73" fill="#FEF08A" />
+    <polygon points="168,90 165,83 171,83" fill="#FEF08A" />
+    <polygon points="156,78 163,75 163,81" fill="#FEF08A" />
+    <polygon points="180,78 173,75 173,81" fill="#FEF08A" />
+  </g>
+  <text x="206" y="75" class="mono" font-size="10.5" fill="#000">SPICE</text>
+  <text x="206" y="89" class="mono" font-size="10.5" fill="#000">FLOWS</text>
+
+  
+  <rect x="280" y="12" width="250" height="114" fill="#000" />
+  <rect x="274" y="6" width="250" height="114" fill="#F4F0EA" stroke="#000" stroke-width="3.5" />
+  <rect x="274" y="6" width="250" height="30" fill="#86EFAC" stroke="#000" stroke-width="3.5" />
+  <text x="286" y="26" class="mono" font-size="12" fill="#000">LOTR // MIDDLE-EARTH</text>
+  
+  <g class="ring" transform="translate(338, 78)">
+    <circle cx="3" cy="3" r="24" fill="none" stroke="#000" stroke-width="11" />
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#000" stroke-width="13" />
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#FACC15" stroke-width="7" />
+    <circle cx="-16" cy="-16" r="3" fill="#FFFFFF" />
+  </g>
+  <rect x="394" y="60" width="106" height="24" fill="#000" />
+  <rect x="391" y="57" width="106" height="24" fill="#FEF08A" stroke="#000" stroke-width="2.5" />
+  <text x="444" y="74" text-anchor="middle" class="mono" font-size="12" fill="#000">MELLON ✦</text>
+  <text x="444" y="102" text-anchor="middle" class="mono" font-size="10.5" fill="#000">ONE RING LORE</text>
+
+  
+  <rect x="548" y="12" width="250" height="114" fill="#000" />
+  <rect x="542" y="6" width="250" height="114" fill="#18181B" stroke="#000" stroke-width="3.5" />
+  <rect x="542" y="6" width="250" height="30" fill="#FDA4AF" stroke="#000" stroke-width="3.5" />
+  <text x="554" y="26" class="mono" font-size="12" fill="#000">STAR WARS // FORCE</text>
+  
+  <g class="saber">
+    <line x1="598" y1="100" x2="664" y2="52" stroke="#67E8F9" stroke-width="8" stroke-linecap="round" />
+    <line x1="598" y1="100" x2="664" y2="52" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+    <line x1="664" y1="100" x2="598" y2="52" stroke="#FB7185" stroke-width="8" stroke-linecap="round" />
+    <line x1="664" y1="100" x2="598" y2="52" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+  </g>
+  
+  <line x1="584" y1="110" x2="600" y2="98" stroke="#E4E4E7" stroke-width="8" stroke-linecap="square" />
+  <line x1="678" y1="110" x2="662" y2="98" stroke="#E4E4E7" stroke-width="8" stroke-linecap="square" />
+  <rect x="692" y="62" width="84" height="24" fill="#FEF08A" stroke="#000" stroke-width="2" />
+  <text x="734" y="78" text-anchor="middle" class="mono" font-size="11.5" fill="#000">JEDI</text>
+  <text x="734" y="102" text-anchor="middle" class="mono" font-size="10.5" fill="#FFFFFF">CLONE WARS</text>
+
+  
+  <rect x="12" y="144" width="384" height="114" fill="#000" />
+  <rect x="6" y="138" width="384" height="114" fill="#F4F0EA" stroke="#000" stroke-width="3.5" />
+  <rect x="6" y="138" width="384" height="30" fill="#C4B5FD" stroke="#000" stroke-width="3.5" />
+  <text x="18" y="158" class="mono" font-size="12" fill="#000">HARRY POTTER // WIZARDING WORLD</text>
+  
+  <g class="bolt">
+    <polygon points="62,180 42,212 58,212 46,242 82,204 64,204 76,180" fill="#FEF08A" stroke="#000" stroke-width="3" stroke-linejoin="miter" />
+  </g>
+  
+  <g class="snitch">
+    <path d="M168,210 Q140,192 124,202 Q142,214 168,212 Z" fill="#FFFFFF" stroke="#000" stroke-width="2.5" class="wl" />
+    <path d="M192,210 Q220,192 236,202 Q218,214 192,212 Z" fill="#FFFFFF" stroke="#000" stroke-width="2.5" class="wr" />
+    <circle cx="180" cy="212" r="13" fill="#FACC15" stroke="#000" stroke-width="3" />
+    <circle cx="176" cy="208" r="3" fill="#FFFFFF" />
+  </g>
+  <rect x="260" y="190" width="110" height="26" fill="#000" />
+  <rect x="257" y="187" width="110" height="26" fill="#FEF08A" stroke="#000" stroke-width="2.5" />
+  <text x="312" y="205" text-anchor="middle" class="mono" font-size="12" fill="#000">⚡ LUMOS</text>
+  <text x="312" y="234" text-anchor="middle" class="mono" font-size="10.5" fill="#000">MISCHIEF MANAGED</text>
+
+  
+  <rect x="414" y="144" width="384" height="114" fill="#000" />
+  <rect x="408" y="138" width="384" height="114" fill="#18181B" stroke="#000" stroke-width="3.5" />
+  <rect x="408" y="138" width="384" height="30" fill="#67E8F9" stroke="#000" stroke-width="3.5" />
+  <text x="420" y="158" class="mono" font-size="12" fill="#000">ASTRONOMY // DEEP SKY &amp; XAS</text>
+  
+  <polygon points="444,182 447,190 455,193 447,196 444,204 441,196 433,193 441,190" fill="#FEF08A" class="st1" />
+  <polygon points="578,180 580,186 586,188 580,190 578,196 576,190 570,188 576,186" fill="#C4B5FD" class="st2" />
+  <polygon points="452,230 454,235 459,237 454,239 452,244 450,239 445,237 450,235" fill="#86EFAC" class="st3" />
+  
+  <g transform="translate(514, 212)">
+    <ellipse cx="0" cy="0" rx="40" ry="13" fill="none" stroke="#67E8F9" stroke-width="3" transform="rotate(-16)" />
+    <circle cx="0" cy="0" r="19" fill="#FEF08A" stroke="#000" stroke-width="3" />
+    <path d="M-36,6 A40,13 -16 0,0 38,-6" fill="none" stroke="#67E8F9" stroke-width="3.5" />
+    <circle cx="0" cy="0" r="5" fill="#FDA4AF" stroke="#000" stroke-width="2" class="moon" />
+  </g>
+  <rect x="614" y="187" width="154" height="26" fill="#86EFAC" stroke="#000" stroke-width="2.5" />
+  <text x="691" y="205" text-anchor="middle" class="mono" font-size="12" fill="#000">STARGAZER ★</text>
+  <text x="691" y="234" text-anchor="middle" class="mono" font-size="10.5" fill="#E4E4E7">NIGHT SKIES &amp; ORBITS</text>
+</svg>

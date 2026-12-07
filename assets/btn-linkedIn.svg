@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 186 54" width="186" height="54">
+  <defs><style>.m{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:900;fill:#000}@keyframes b{0%,100%{transform:translate(0,0)}50%{transform:translate(2px,-2px)}}.a{animation:b 1.4s ease-in-out infinite}</style></defs>
+  <rect x="8" y="8" width="172" height="40" fill="#000" />
+  <rect x="3" y="3" width="172" height="40" fill="#67E8F9" stroke="#000" stroke-width="3" />
+  <text x="15" y="21" class="m" font-size="12.5">LINKEDIN</text>
+  <text x="15" y="35" class="m" font-size="10.5">anshumanray25</text>
+  <text x="154" y="28" class="m a" font-size="16">↗</text>
+</svg>

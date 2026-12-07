@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="100%">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace; }
+      .sans { font-family: 'Space Grotesk', 'Inter', system-ui, -apple-system, sans-serif; }
+      @keyframes floatA { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+      @keyframes floatB { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(6px); } }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.35); } }
+      .fa { animation: floatA 3.0s ease-in-out infinite; }
+      .fb { animation: floatB 3.4s ease-in-out infinite; }
+      .spin { transform-box: fill-box; transform-origin: center; animation: spin 12s linear infinite; }
+      .cursor { animation: blink 0.95s step-end infinite; }
+      .dot { transform-box: fill-box; transform-origin: center; animation: pulse 1.6s ease-in-out infinite; }
+    </style>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.2" fill="#000000" opacity="0.14" />
+    </pattern>
+  </defs>
+
+  
+  <rect x="14" y="14" width="778" height="198" fill="#000000" />
+  
+  <rect x="6" y="6" width="778" height="198" fill="#F4F0EA" stroke="#000000" stroke-width="4" />
+  <rect x="8" y="46" width="774" height="156" fill="url(#dots)" />
+
+  
+  <rect x="6" y="6" width="778" height="40" fill="#FEF08A" stroke="#000000" stroke-width="4" />
+  <rect x="22" y="18" width="16" height="16" fill="#FDA4AF" stroke="#000000" stroke-width="2.5" />
+  <rect x="46" y="18" width="16" height="16" fill="#86EFAC" stroke="#000000" stroke-width="2.5" />
+  <rect x="70" y="18" width="16" height="16" fill="#67E8F9" stroke="#000000" stroke-width="2.5" />
+  <text x="102" y="31" class="mono" font-size="13" font-weight="900" fill="#000000" letter-spacing="1">
+    PRANAM! // apathete-str
+  </text>
+
+  
+  <rect x="649" y="17" width="122" height="22" fill="#000000" />
+  <rect x="646" y="14" width="122" height="22" fill="#86EFAC" stroke="#000000" stroke-width="2.5" />
+  <circle cx="662" cy="25" r="4" fill="#000000" class="dot" />
+  <text x="674" y="29" class="mono" font-size="11.5" font-weight="900" fill="#000000">LINUX LAB</text>
+
+  
+  <text x="39" y="114" class="sans" font-size="52" font-weight="900" fill="#000000" letter-spacing="-1.5">ANSHUMAN RAY</text>
+  <text x="34" y="109" class="sans" font-size="52" font-weight="900" fill="#FEF08A" stroke="#000000" stroke-width="3" letter-spacing="-1.5">ANSHUMAN RAY</text>
+
+  
+  <rect x="38" y="132" width="466" height="32" fill="#000000" />
+  <rect x="34" y="128" width="466" height="32" fill="#FFFFFF" stroke="#000000" stroke-width="3" />
+  <text x="48" y="149" class="mono" font-size="13" font-weight="800" fill="#000000">
+    CS + MATH • DISTRO-HOPPER • SYSTEMS &amp; ML
+  </text>
+
+  
+  <text x="36" y="187" class="mono" font-size="13.5" font-weight="800" fill="#000000">
+    &gt; fish :: building_things &amp;&amp; chasing_stars
+  </text>
+  <rect x="392" y="174" width="11" height="16" fill="#000000" class="cursor" />
+
+  
+  <g class="fa">
+    <g transform="translate(526, 68) rotate(-3.5)">
+      <rect x="5" y="5" width="134" height="36" fill="#000000" />
+      <rect x="0" y="0" width="134" height="36" fill="#86EFAC" stroke="#000000" stroke-width="3" />
+      <text x="67" y="23" text-anchor="middle" class="mono" font-size="13.5" font-weight="900" fill="#000000">RUST • C++</text>
+    </g>
+  </g>
+
+  <g class="fb">
+    <g transform="translate(534, 142) rotate(2.5)">
+      <rect x="5" y="5" width="142" height="36" fill="#000000" />
+      <rect x="0" y="0" width="142" height="36" fill="#67E8F9" stroke="#000000" stroke-width="3" />
+      <text x="71" y="23" text-anchor="middle" class="mono" font-size="13.5" font-weight="900" fill="#000000">PYTHON • ML</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(724, 120)">
+    <g class="spin">
+      <polygon points="0,-38 9,-24 27,-27 24,-9 38,0 24,9 27,27 9,24 0,38 -9,24 -27,27 -24,9 -38,0 -24,-9 -27,-27 -9,-24" fill="#C4B5FD" stroke="#000000" stroke-width="3" />
+    </g>
+    <text x="0" y="5" text-anchor="middle" class="mono" font-size="12" font-weight="900" fill="#000000">DEV</text>
+  </g>
+</svg>
