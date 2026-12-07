@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 132" width="180" height="132">
+  <defs>
+    <style>
+      .m { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace; font-weight: 900; }
+      
+      @keyframes waveA { 0%, 100% { transform: translateX(-5px); } 50% { transform: translateX(6px); } }
+      @keyframes waveB { 0%, 100% { transform: translateX(5px); } 50% { transform: translateX(-6px); } }
+      .wa { animation: waveA 1.6s ease-in-out infinite; }
+      .wb { animation: waveB 1.6s ease-in-out infinite; }
+    
+    </style>
+    <pattern id="d" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#000" opacity="0.14" />
+    </pattern>
+  </defs>
+  <rect x="10" y="10" width="164" height="116" fill="#000" />
+  <rect x="4" y="4" width="164" height="116" fill="#FFFFFF" stroke="#000" stroke-width="3.5" />
+  <rect x="6" y="6" width="160" height="82" fill="#00E5FF" />
+  <rect x="6" y="6" width="160" height="82" fill="url(#d)" />
+  <line x1="4" y1="88" x2="168" y2="88" stroke="#000" stroke-width="3.5" />
+  <rect x="6" y="90" width="160" height="28" fill="#FF2E93" />
+  <text x="86" y="109" text-anchor="middle" class="m" font-size="14" fill="#000" letter-spacing="0.8">TAILWIND</text>
+  
+    <g transform="translate(86, 48)">
+      <g class="wa">
+        <path d="M-32,-4 Q-16,-24 0,-8 T32,-12 Q16,8 0,-2 T-32,-4 Z" fill="#FFDE00" stroke="#000" stroke-width="3" />
+      </g>
+      <g class="wb">
+        <path d="M-32,14 Q-16,-6 0,10 T32,6 Q16,26 0,16 T-32,14 Z" fill="#FFFFFF" stroke="#000" stroke-width="3" />
+      </g>
+    </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 144" width="210" height="144">
+  <defs>
+    <style>
+      .m { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace; font-weight: 900; }
+      @keyframes beat { 0%, 100% { transform: scale(1); } 35% { transform: scale(1.22); } 60% { transform: scale(0.95); } }
+      @keyframes packet { 0% { transform: translateY(28px); opacity: 0; } 50% { opacity: 1; } 100% { transform: translateY(-28px); opacity: 0; } }
+      .ht { animation: beat 1.3s ease-in-out infinite; }
+      .pk { animation: packet 1.8s linear infinite; }
+    </style>
+  </defs>
+  <rect x="10" y="10" width="194" height="128" fill="#000" />
+  <rect x="4" y="4" width="194" height="128" fill="#A855F7" stroke="#000" stroke-width="3.5" />
+  <rect x="4" y="4" width="194" height="30" fill="#FF2E93" stroke="#000" stroke-width="3.5" />
+  <text x="101" y="24" text-anchor="middle" class="m" font-size="11.5" fill="#FFF">OPEN SOURCE COMMUNITY</text>
+
+  <!-- Git Branch Graph -->
+  <line x1="42" y1="48" x2="42" y2="118" stroke="#000" stroke-width="5" />
+  <path d="M42,102 C78,102 78,66 42,66" fill="none" stroke="#FFDE00" stroke-width="5" />
+  <circle cx="42" cy="54" r="8" fill="#A3FF12" stroke="#000" stroke-width="3" />
+  <circle cx="42" cy="112" r="8" fill="#00E5FF" stroke="#000" stroke-width="3" />
+  <circle cx="69" cy="84" r="8" fill="#FFDE00" stroke="#000" stroke-width="3" />
+  <circle cx="42" cy="84" r="4" fill="#FFF" class="pk" />
+
+  <!-- Pulsing FOSS Heart -->
+  <g transform="translate(142, 74)">
+    <g class="ht">
+      <path d="M0,20 C-28,4 -28,-18 -12,-18 C-4,-18 0,-10 0,-10 C0,-10 4,-18 12,-18 C28,-18 28,4 0,20 Z"
+        fill="#FF2E93" stroke="#000" stroke-width="3.5" />
+    </g>
+  </g>
+  <rect x="102" y="102" width="82" height="20" fill="#FFDE00" stroke="#000" stroke-width="2.5" />
+  <text x="143" y="116" text-anchor="middle" class="m" font-size="10" fill="#000">PR MERGED</text>
+</svg>

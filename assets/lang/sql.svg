@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 132" width="180" height="132">
+  <defs>
+    <style>
+      .m { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace; font-weight: 900; }
+      
+      @keyframes pulseDisk { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+      .d1 { animation: pulseDisk 1.4s ease-in-out infinite; }
+      .d2 { animation: pulseDisk 1.4s ease-in-out infinite 0.3s; }
+    
+    </style>
+    <pattern id="d" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#000" opacity="0.14" />
+    </pattern>
+  </defs>
+  <rect x="10" y="10" width="164" height="116" fill="#000" />
+  <rect x="4" y="4" width="164" height="116" fill="#FFFFFF" stroke="#000" stroke-width="3.5" />
+  <rect x="6" y="6" width="160" height="82" fill="#00E5FF" />
+  <rect x="6" y="6" width="160" height="82" fill="url(#d)" />
+  <line x1="4" y1="88" x2="168" y2="88" stroke="#000" stroke-width="3.5" />
+  <rect x="6" y="90" width="160" height="28" fill="#A855F7" />
+  <text x="86" y="109" text-anchor="middle" class="m" font-size="14" fill="#000" letter-spacing="0.8">SQL</text>
+  
+    <g transform="translate(86, 52)">
+      <path d="M-32,2 L-32,18 A32,10 0 0,0 32,18 L32,2 Z" fill="#FF6B00" stroke="#000" stroke-width="3" />
+      <ellipse cx="0" cy="2" rx="32" ry="10" fill="#FFDE00" stroke="#000" stroke-width="3" />
+      <g class="d2">
+        <path d="M-32,-12 L-32,2 A32,10 0 0,0 32,2 L32,-12 Z" fill="#A3FF12" stroke="#000" stroke-width="3" />
+        <ellipse cx="0" cy="-12" rx="32" ry="10" fill="#FF2E93" stroke="#000" stroke-width="3" />
+      </g>
+      <g class="d1">
+        <ellipse cx="0" cy="-22" rx="32" ry="10" fill="#FFDE00" stroke="#000" stroke-width="3" />
+      </g>
+    </g>
+</svg>

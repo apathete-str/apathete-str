@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 192" width="410" height="192">
+  <defs>
+    <style>
+      .m { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace; font-weight: 900; }
+      .s { font-family: 'Space Grotesk', 'Arial Black', system-ui, sans-serif; font-weight: 900; }
+      @keyframes waveShift { 0%, 100% { transform: translateX(-10px); } 50% { transform: translateX(10px); } }
+      @keyframes sunPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.07); } }
+      .wv { animation: waveShift 2.6s ease-in-out infinite; }
+      .sn { animation: sunPulse 3.2s ease-in-out infinite; }
+    </style>
+    <clipPath id="riverClip"><rect x="6" y="142" width="390" height="38" /></clipPath>
+  </defs>
+
+  <rect x="12" y="12" width="394" height="174" fill="#000" />
+  <rect x="4" y="4" width="394" height="174" fill="#FF6B00" stroke="#000" stroke-width="4" />
+  <rect x="4" y="4" width="394" height="32" fill="#FFDE00" stroke="#000" stroke-width="4" />
+  <text x="16" y="25" class="m" font-size="12.5" fill="#000">LOCATION // KOLKATA, INDIA</text>
+  <rect x="306" y="10" width="84" height="20" fill="#000" />
+  <text x="348" y="24" text-anchor="middle" class="m" font-size="10" fill="#FFDE00">CITY OF JOY</text>
+
+  <!-- Glowing Sunset Over Hooghly -->
+  <g transform="translate(200, 128)">
+    <g class="sn">
+      <circle cx="0" cy="0" r="46" fill="#FFDE00" stroke="#000" stroke-width="3.5" />
+    </g>
+  </g>
+
+  <!-- Iconic Howrah Bridge Cantilever Steel Truss -->
+  <g stroke="#000" stroke-linecap="square" stroke-linejoin="miter">
+    <!-- Main Deck -->
+    <line x1="12" y1="136" x2="390" y2="136" stroke-width="6" />
+    <!-- Two Iconic Cantilever Towers -->
+    <polygon points="104,136 112,56 126,56 134,136" fill="#18181B" stroke-width="3.5" />
+    <polygon points="268,136 276,56 290,56 298,136" fill="#18181B" stroke-width="3.5" />
+    <!-- Top Cantilever Arch Chords -->
+    <path d="M18,136 L112,56 L201,88 L290,56 L384,136" fill="none" stroke-width="5" />
+    <!-- Steel Truss Diagonals (Left, Center, Right) -->
+    <path d="M44,136 L68,94 L88,136 L112,56 M134,136 L158,74 L180,136 L201,88 L222,136 L244,74 L268,136 M290,56 L314,136 L334,94 L358,136"
+      fill="none" stroke-width="3" />
+    <!-- Vertical Hangers -->
+    <line x1="68" y1="94" x2="68" y2="136" stroke-width="2.5" />
+    <line x1="158" y1="74" x2="158" y2="136" stroke-width="2.5" />
+    <line x1="201" y1="88" x2="201" y2="136" stroke-width="2.5" />
+    <line x1="244" y1="74" x2="244" y2="136" stroke-width="2.5" />
+    <line x1="334" y1="94" x2="334" y2="136" stroke-width="2.5" />
+    <!-- Tower Crossbars -->
+    <line x1="108" y1="82" x2="130" y2="82" stroke="#FFDE00" stroke-width="3" />
+    <line x1="272" y1="82" x2="294" y2="82" stroke="#FFDE00" stroke-width="3" />
+  </g>
+
+  <!-- Animated Hooghly River Waves -->
+  <rect x="6" y="140" width="390" height="36" fill="#00E5FF" stroke="#000" stroke-width="3" />
+  <g clip-path="url(#riverClip)">
+    <g class="wv">
+      <path d="M-20,152 Q10,144 40,152 T100,152 T160,152 T220,152 T280,152 T340,152 T400,152 T460,152"
+        fill="none" stroke="#000" stroke-width="3" />
+      <path d="M-10,164 Q20,156 50,164 T110,164 T170,164 T230,164 T290,164 T350,164 T410,164 T470,164"
+        fill="none" stroke="#FFF" stroke-width="2.5" />
+    </g>
+  </g>
+
+  <!-- Corner Tag -->
+  <rect x="16" y="46" width="128" height="22" fill="#000" />
+  <rect x="13" y="43" width="128" height="22" fill="#A3FF12" stroke="#000" stroke-width="2.5" />
+  <text x="77" y="58" text-anchor="middle" class="m" font-size="10.5" fill="#000">HOWRAH BRIDGE</text>
+</svg>

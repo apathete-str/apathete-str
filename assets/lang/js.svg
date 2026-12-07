@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 132" width="180" height="132">
+  <defs>
+    <style>
+      .m { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace; font-weight: 900; }
+      
+      @keyframes zap { 0%, 80%, 100% { transform: scale(1) rotate(0deg); } 86% { transform: scale(1.2) rotate(-6deg); } 93% { transform: scale(1.1) rotate(5deg); } }
+      .zp { animation: zap 1.6s ease-in-out infinite; }
+    
+    </style>
+    <pattern id="d" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#000" opacity="0.14" />
+    </pattern>
+  </defs>
+  <rect x="10" y="10" width="164" height="116" fill="#000" />
+  <rect x="4" y="4" width="164" height="116" fill="#FFFFFF" stroke="#000" stroke-width="3.5" />
+  <rect x="6" y="6" width="160" height="82" fill="#FFDE00" />
+  <rect x="6" y="6" width="160" height="82" fill="url(#d)" />
+  <line x1="4" y1="88" x2="168" y2="88" stroke="#000" stroke-width="3.5" />
+  <rect x="6" y="90" width="160" height="28" fill="#FF2E93" />
+  <text x="86" y="109" text-anchor="middle" class="m" font-size="14" fill="#000" letter-spacing="0.8">JAVASCRIPT</text>
+  
+    <g transform="translate(86, 48)">
+      <rect x="-46" y="-24" width="52" height="48" fill="#000" />
+      <text x="-20" y="12" text-anchor="middle" class="m" font-size="28" fill="#FFDE00">JS</text>
+      <g transform="translate(26, 0)"><g class="zp">
+        <polygon points="4,-28 -14,2 0,2 -8,28 18,-4 4,-4" fill="#FF2E93" stroke="#000" stroke-width="3" stroke-linejoin="miter" />
+      </g></g>
+    </g>
+</svg>

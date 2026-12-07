@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 132" width="180" height="132">
+  <defs>
+    <style>
+      .m { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace; font-weight: 900; }
+      
+      @keyframes flame { 0%, 100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-6px) scale(1.08); } }
+      .flm { animation: flame 1.2s ease-in-out infinite; }
+    
+    </style>
+    <pattern id="d" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#000" opacity="0.14" />
+    </pattern>
+  </defs>
+  <rect x="10" y="10" width="164" height="116" fill="#000" />
+  <rect x="4" y="4" width="164" height="116" fill="#FFFFFF" stroke="#000" stroke-width="3.5" />
+  <rect x="6" y="6" width="160" height="82" fill="#FF6B00" />
+  <rect x="6" y="6" width="160" height="82" fill="url(#d)" />
+  <line x1="4" y1="88" x2="168" y2="88" stroke="#000" stroke-width="3.5" />
+  <rect x="6" y="90" width="160" height="28" fill="#FFDE00" />
+  <text x="86" y="109" text-anchor="middle" class="m" font-size="14" fill="#000" letter-spacing="0.8">SVELTE 5</text>
+  
+    <g transform="translate(86, 48)">
+      <g class="flm">
+        <path d="M12,-28 C26,-18 24,-2 8,6 L16,14 C26,24 6,34 -12,24 C-26,14 -24,-2 -8,-10 L-16,-18 C-22,-28 0,-34 12,-28 Z"
+          fill="#FF2E93" stroke="#000" stroke-width="3.5" />
+        <text x="0" y="7" text-anchor="middle" class="m" font-size="22" fill="#FFDE00">S5</text>
+      </g>
+    </g>
+</svg>

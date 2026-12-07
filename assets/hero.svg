@@ -1,84 +1,104 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 245" width="100%">
   <defs>
     <style>
-      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace; }
-      .sans { font-family: 'Space Grotesk', 'Inter', system-ui, -apple-system, sans-serif; }
-      @keyframes floatA { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
-      @keyframes floatB { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(6px); } }
+      .m { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace; font-weight: 900; }
+      .s { font-family: 'Space Grotesk', 'Arial Black', system-ui, sans-serif; font-weight: 900; }
+      @keyframes bobA { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+      @keyframes bobB { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(7px); } }
       @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
       @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-      @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.35); } }
-      .fa { animation: floatA 3.0s ease-in-out infinite; }
-      .fb { animation: floatB 3.4s ease-in-out infinite; }
-      .spin { transform-box: fill-box; transform-origin: center; animation: spin 12s linear infinite; }
-      .cursor { animation: blink 0.95s step-end infinite; }
-      .dot { transform-box: fill-box; transform-origin: center; animation: pulse 1.6s ease-in-out infinite; }
+      @keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-820px); } }
+      .ba { animation: bobA 2.4s ease-in-out infinite; }
+      .bb { animation: bobB 2.8s ease-in-out infinite; }
+      .sp { animation: spin 10s linear infinite; }
+      .cur { animation: blink 0.9s step-end infinite; }
+      .tk { animation: ticker 13s linear infinite; }
     </style>
-    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="3" cy="3" r="1.2" fill="#000000" opacity="0.14" />
+    <pattern id="popDots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="#000" opacity="0.16" />
     </pattern>
+    <pattern id="hazard" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="9" height="18" fill="#000" />
+      <rect x="9" width="9" height="18" fill="#FFDE00" />
+    </pattern>
+    <clipPath id="tkClip"><rect x="10" y="198" width="812" height="32" /></clipPath>
   </defs>
 
-  
-  <rect x="14" y="14" width="778" height="198" fill="#000000" />
-  
-  <rect x="6" y="6" width="778" height="198" fill="#F4F0EA" stroke="#000000" stroke-width="4" />
-  <rect x="8" y="46" width="774" height="156" fill="url(#dots)" />
+  <!-- Hard Shadow -->
+  <rect x="14" y="14" width="820" height="224" fill="#000" />
+  <!-- Main Pop Canvas -->
+  <rect x="6" y="6" width="820" height="224" fill="#00E5FF" stroke="#000" stroke-width="4" />
+  <rect x="8" y="46" width="816" height="150" fill="url(#popDots)" />
 
-  
-  <rect x="6" y="6" width="778" height="40" fill="#FEF08A" stroke="#000000" stroke-width="4" />
-  <rect x="22" y="18" width="16" height="16" fill="#FDA4AF" stroke="#000000" stroke-width="2.5" />
-  <rect x="46" y="18" width="16" height="16" fill="#86EFAC" stroke="#000000" stroke-width="2.5" />
-  <rect x="70" y="18" width="16" height="16" fill="#67E8F9" stroke="#000000" stroke-width="2.5" />
-  <text x="102" y="31" class="mono" font-size="13" font-weight="900" fill="#000000" letter-spacing="1">
-    PRANAM! // apathete-str
-  </text>
+  <!-- Top Bar -->
+  <rect x="6" y="6" width="820" height="40" fill="#FF2E93" stroke="#000" stroke-width="4" />
+  <rect x="22" y="18" width="16" height="16" fill="#FFDE00" stroke="#000" stroke-width="2.5" />
+  <rect x="46" y="18" width="16" height="16" fill="#A3FF12" stroke="#000" stroke-width="2.5" />
+  <rect x="70" y="18" width="16" height="16" fill="#FFFFFF" stroke="#000" stroke-width="2.5" />
+  <text x="102" y="31" class="m" font-size="14" fill="#FFFFFF" letter-spacing="1.2">PRANAM! // apathete-str@kolkata</text>
 
-  
-  <rect x="649" y="17" width="122" height="22" fill="#000000" />
-  <rect x="646" y="14" width="122" height="22" fill="#86EFAC" stroke="#000000" stroke-width="2.5" />
-  <circle cx="662" cy="25" r="4" fill="#000000" class="dot" />
-  <text x="674" y="29" class="mono" font-size="11.5" font-weight="900" fill="#000000">LINUX LAB</text>
+  <!-- Hazard Strip on Top Right -->
+  <rect x="650" y="14" width="162" height="24" fill="url(#hazard)" stroke="#000" stroke-width="2.5" />
+  <rect x="668" y="17" width="126" height="18" fill="#000" />
+  <text x="731" y="30" text-anchor="middle" class="m" font-size="11.5" fill="#A3FF12">● ONLINE &amp; HACKING</text>
 
-  
-  <text x="39" y="114" class="sans" font-size="52" font-weight="900" fill="#000000" letter-spacing="-1.5">ANSHUMAN RAY</text>
-  <text x="34" y="109" class="sans" font-size="52" font-weight="900" fill="#FEF08A" stroke="#000000" stroke-width="3" letter-spacing="-1.5">ANSHUMAN RAY</text>
+  <!-- Tilted Intro Sticker -->
+  <g transform="translate(34, 60) rotate(-3)">
+    <rect x="4" y="4" width="126" height="26" fill="#000" />
+    <rect x="0" y="0" width="126" height="26" fill="#FFDE00" stroke="#000" stroke-width="3" />
+    <text x="63" y="18" text-anchor="middle" class="m" font-size="13" fill="#000">PRANAM! ⚡</text>
+  </g>
 
-  
-  <rect x="38" y="132" width="466" height="32" fill="#000000" />
-  <rect x="34" y="128" width="466" height="32" fill="#FFFFFF" stroke="#000000" stroke-width="3" />
-  <text x="48" y="149" class="mono" font-size="13" font-weight="800" fill="#000000">
-    CS + MATH • DISTRO-HOPPER • SYSTEMS &amp; ML
-  </text>
+  <!-- Chunky 3D Pop Wordmark -->
+  <text x="41" y="142" class="s" font-size="58" fill="#000" letter-spacing="-1.5">ANSHUMAN RAY</text>
+  <text x="35" y="136" class="s" font-size="58" fill="#FFDE00" stroke="#000" stroke-width="3.5" letter-spacing="-1.5">ANSHUMAN RAY</text>
 
-  
-  <text x="36" y="187" class="mono" font-size="13.5" font-weight="800" fill="#000000">
-    &gt; fish :: building_things &amp;&amp; chasing_stars
-  </text>
-  <rect x="392" y="174" width="11" height="16" fill="#000000" class="cursor" />
+  <!-- Terminal Subtitle Box -->
+  <rect x="38" y="154" width="496" height="32" fill="#000" />
+  <rect x="34" y="150" width="496" height="32" fill="#FFFFFF" stroke="#000" stroke-width="3" />
+  <text x="48" y="171" class="m" font-size="13" fill="#000">&gt; CS MAJOR • LINUX HOPPER • RUST + OPEN SOURCE</text>
+  <rect x="498" y="158" width="11" height="16" fill="#FF2E93" class="cur" />
 
-  
-  <g class="fa">
-    <g transform="translate(526, 68) rotate(-3.5)">
-      <rect x="5" y="5" width="134" height="36" fill="#000000" />
-      <rect x="0" y="0" width="134" height="36" fill="#86EFAC" stroke="#000000" stroke-width="3" />
-      <text x="67" y="23" text-anchor="middle" class="mono" font-size="13.5" font-weight="900" fill="#000000">RUST • C++</text>
+  <!-- Floating Funky Stickers -->
+  <g transform="translate(566, 68)">
+    <g class="ba">
+      <g transform="rotate(-4)">
+        <rect x="5" y="5" width="142" height="38" fill="#000" />
+        <rect x="0" y="0" width="142" height="38" fill="#A3FF12" stroke="#000" stroke-width="3" />
+        <text x="71" y="24" text-anchor="middle" class="m" font-size="14" fill="#000">ZERO BLOAT ⚡</text>
+      </g>
     </g>
   </g>
 
-  <g class="fb">
-    <g transform="translate(534, 142) rotate(2.5)">
-      <rect x="5" y="5" width="142" height="36" fill="#000000" />
-      <rect x="0" y="0" width="142" height="36" fill="#67E8F9" stroke="#000000" stroke-width="3" />
-      <text x="71" y="23" text-anchor="middle" class="mono" font-size="13.5" font-weight="900" fill="#000000">PYTHON • ML</text>
+  <g transform="translate(578, 128)">
+    <g class="bb">
+      <g transform="rotate(3)">
+        <rect x="5" y="5" width="146" height="38" fill="#000" />
+        <rect x="0" y="0" width="146" height="38" fill="#A855F7" stroke="#000" stroke-width="3" />
+        <text x="73" y="24" text-anchor="middle" class="m" font-size="14" fill="#FFF">FOSS &amp; ROMS</text>
+      </g>
     </g>
   </g>
 
-  
-  <g transform="translate(724, 120)">
-    <g class="spin">
-      <polygon points="0,-38 9,-24 27,-27 24,-9 38,0 24,9 27,27 9,24 0,38 -9,24 -27,27 -24,9 -38,0 -24,-9 -27,-27 -9,-24" fill="#C4B5FD" stroke="#000000" stroke-width="3" />
+  <!-- Spinning Pop Starburst -->
+  <g transform="translate(768, 122)">
+    <g class="sp">
+      <polygon points="0,-42 10,-25 30,-30 25,-10 42,0 25,10 30,30 10,25 0,42 -10,25 -30,30 -25,10 -42,0 -25,-10 -30,-30 -10,-25"
+        fill="#FF6B00" stroke="#000" stroke-width="3.5" />
     </g>
-    <text x="0" y="5" text-anchor="middle" class="mono" font-size="12" font-weight="900" fill="#000000">DEV</text>
+    <text x="0" y="5" text-anchor="middle" class="m" font-size="13" fill="#FFF">DEV</text>
+  </g>
+
+  <!-- Bottom Scrolling Ticker Strip -->
+  <rect x="6" y="196" width="820" height="34" fill="#000" />
+  <g clip-path="url(#tkClip)">
+    <g class="tk">
+      <text x="0" y="218" class="m" font-size="13.5" fill="#FFDE00" textLength="800" lengthAdjust="spacing">
+        ★ RUST ★ C++ ★ PYTHON ★ JAVA ★ LINUX ★ CUSTOM ROMS ★ DUNE ★ STAR WARS ★ ASTRONOMY ★ KOLKATA
+      </text>
+      <text x="820" y="218" class="m" font-size="13.5" fill="#FFDE00" textLength="800" lengthAdjust="spacing">
+        ★ RUST ★ C++ ★ PYTHON ★ JAVA ★ LINUX ★ CUSTOM ROMS ★ DUNE ★ STAR WARS ★ ASTRONOMY ★ KOLKATA
+      </text>
+    </g>
   </g>
 </svg>

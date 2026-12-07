@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 165" width="270" height="165">
+  <defs>
+    <style>
+      .m { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace; font-weight: 900; }
+      @keyframes rise { 0%, 100% { transform: translateY(6px) rotate(-2deg); } 50% { transform: translateY(-7px) rotate(2deg); } }
+      @keyframes maw { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+      @keyframes sand { 0% { transform: translate(0, 0); opacity: 1; } 100% { transform: translate(16px, -20px); opacity: 0; } }
+      .wr { animation: rise 2.0s ease-in-out infinite; }
+      .mw { animation: maw 1.2s ease-in-out infinite; }
+      .sn1 { animation: sand 1.4s ease-out infinite; }
+      .sn2 { animation: sand 1.4s ease-out infinite 0.5s; }
+    </style>
+  </defs>
+  <rect x="10" y="10" width="254" height="149" fill="#000" />
+  <rect x="4" y="4" width="254" height="149" fill="#FF6B00" stroke="#000" stroke-width="3.5" />
+  <rect x="4" y="4" width="254" height="30" fill="#FFDE00" stroke="#000" stroke-width="3.5" />
+  <text x="16" y="24" class="m" font-size="12.5" fill="#000">DUNE // SHAI-HULUD</text>
+  <text x="246" y="24" text-anchor="end" class="m" font-size="11" fill="#000">ARRAKIS</text>
+
+  <!-- Twin Moons -->
+  <circle cx="220" cy="58" r="14" fill="#FFDE00" stroke="#000" stroke-width="2.5" />
+  <circle cx="192" cy="52" r="7" fill="#FFF" stroke="#000" stroke-width="2" />
+
+  <!-- Background Dune -->
+  <path d="M6,151 Q70,112 145,126 T256,118 L256,151 Z" fill="#FACC15" stroke="#000" stroke-width="3" />
+
+  <!-- Bursting Shai-Hulud Sandworm -->
+  <g transform="translate(110, 102)">
+    <g class="wr">
+      <!-- Segmented Armored Body -->
+      <path d="M-76,44 C-62,0 -26,-38 14,-22 C36,-12 34,24 12,46 Z" fill="#B45309" stroke="#000" stroke-width="3.5" />
+      <path d="M-54,32 C-42,6 -22,-14 0,-8" fill="none" stroke="#000" stroke-width="3" />
+      <path d="M-38,40 C-28,16 -10,0 10,4" fill="none" stroke="#000" stroke-width="3" />
+      <!-- Gaping Concentric Maw with Crystal Teeth -->
+      <g transform="translate(16, -8)">
+        <g class="mw">
+          <circle cx="0" cy="0" r="28" fill="#78350F" stroke="#000" stroke-width="3.5" />
+          <circle cx="2" cy="0" r="20" fill="#000" />
+          <!-- Radial Crysknife Teeth -->
+          <polygon points="2,-20 -2,-10 6,-10" fill="#FFDE00" />
+          <polygon points="2,20 -2,10 6,10" fill="#FFDE00" />
+          <polygon points="-18,0 -8,-4 -8,4" fill="#FFDE00" />
+          <polygon points="22,0 12,-4 12,4" fill="#FFDE00" />
+          <polygon points="-12,-14 -4,-6 -10,-4" fill="#FFF" />
+          <polygon points="16,-14 8,-6 14,-4" fill="#FFF" />
+          <polygon points="-12,14 -4,6 -10,4" fill="#FFF" />
+          <polygon points="16,14 8,6 14,4" fill="#FFF" />
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Flying Sand Bursts -->
+  <rect x="148" y="106" width="6" height="6" fill="#FFDE00" stroke="#000" stroke-width="1.5" class="sn1" />
+  <rect x="164" y="114" width="5" height="5" fill="#FFF" stroke="#000" stroke-width="1.5" class="sn2" />
+
+  <!-- Foreground Dune + Sticker -->
+  <path d="M6,151 Q60,130 130,142 T256,136 L256,151 Z" fill="#FFDE00" stroke="#000" stroke-width="3" />
+  <rect x="176" y="108" width="72" height="22" fill="#000" />
+  <text x="212" y="123" text-anchor="middle" class="m" font-size="10.5" fill="#FFDE00">BLESS MAKER</text>
+</svg>

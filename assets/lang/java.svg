@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 132" width="180" height="132">
+  <defs>
+    <style>
+      .m { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace; font-weight: 900; }
+      
+      @keyframes steam { 0% { transform: translateY(6px); opacity: 0; } 40% { opacity: 1; } 100% { transform: translateY(-12px); opacity: 0; } }
+      .st1 { animation: steam 1.6s ease-out infinite; }
+      .st2 { animation: steam 1.6s ease-out infinite 0.5s; }
+      .st3 { animation: steam 1.6s ease-out infinite 1.0s; }
+    
+    </style>
+    <pattern id="d" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#000" opacity="0.14" />
+    </pattern>
+  </defs>
+  <rect x="10" y="10" width="164" height="116" fill="#000" />
+  <rect x="4" y="4" width="164" height="116" fill="#FFFFFF" stroke="#000" stroke-width="3.5" />
+  <rect x="6" y="6" width="160" height="82" fill="#FF2E93" />
+  <rect x="6" y="6" width="160" height="82" fill="url(#d)" />
+  <line x1="4" y1="88" x2="168" y2="88" stroke="#000" stroke-width="3.5" />
+  <rect x="6" y="90" width="160" height="28" fill="#FFDE00" />
+  <text x="86" y="109" text-anchor="middle" class="m" font-size="14" fill="#000" letter-spacing="0.8">JAVA</text>
+  
+    <g transform="translate(86, 56)">
+      <!-- Hot Steam Waves -->
+      <path d="M-12,-22 Q-18,-30 -10,-38" fill="none" stroke="#FFDE00" stroke-width="3.5" stroke-linecap="round" class="st1" />
+      <path d="M0,-24 Q6,-32 -2,-40" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" class="st2" />
+      <path d="M12,-22 Q18,-30 10,-38" fill="none" stroke="#FFDE00" stroke-width="3.5" stroke-linecap="round" class="st3" />
+      <!-- Cup Handle -->
+      <path d="M22,-12 C38,-12 38,8 20,8" fill="none" stroke="#000" stroke-width="7" />
+      <path d="M22,-12 C36,-12 36,8 20,8" fill="none" stroke="#FFF" stroke-width="3" />
+      <!-- Cup Body -->
+      <path d="M-24,-16 L24,-16 L18,16 L-18,16 Z" fill="#FFF" stroke="#000" stroke-width="3.5" stroke-linejoin="round" />
+      <rect x="-18" y="-12" width="36" height="7" fill="#78350F" />
+      <!-- Saucer -->
+      <rect x="-32" y="16" width="64" height="8" rx="3" fill="#FFDE00" stroke="#000" stroke-width="3" />
+    </g>
+</svg>
