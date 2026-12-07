@@ -4,29 +4,29 @@
   <img src="./assets/hero.svg" alt="Pranam! Anshuman Ray" width="100%" />
 </a>
 
-<br /><br />
+<!-- <br /><br /> -->
 
 <!-- PRIMARY SECTIONS -->
 <img src="./assets/languages.svg" alt="Languages" width="100%" />
 
-<br /><br />
+<!-- <br /><br /> -->
 
 <img src="./assets/frameworks.svg" alt="Frameworks and Platforms" width="100%" />
 
-<br /><br />
+<!-- <br /><br /> -->
 
 <img src="./assets/interests.svg" alt="Tech Interests" width="100%" />
 
-<br /><br />
+<!-- <br /><br /> -->
 
 <!-- SECONDARY SECTIONS -->
-<img src="./assets/lore.svg" alt="Lore and Cosmos" width="82%" />
+<img src="./assets/lore.svg" alt="Lore and Cosmos" width="100%" />
 
-<br /><br />
+<!-- <br /><br /> -->
 
-<img src="./assets/roots.svg" alt="Kolkata and St. Xavier's College" width="82%" />
+<img src="./assets/roots.svg" alt="Kolkata and St. Xavier's College" width="100%" />
 
-<br /><br />
+<!-- <br /><br /> -->
 
 <!-- SOCIAL LINKS -->
 <p>
